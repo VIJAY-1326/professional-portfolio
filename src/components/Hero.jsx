@@ -27,6 +27,7 @@ export default function Hero({ onOpenResumeModal }) {
     { name: 'Node.js', color: '#10B981' },
     { name: 'Express', color: '#8B5CF6' },
     { name: 'MySQL', color: '#38BDF8' },
+    { name: 'Tailwind CSS', color: '#38BDF8' },
     { name: 'Docker', color: '#60A5FA' },
     { name: 'JavaScript', color: '#FACC15' }
   ];
@@ -48,14 +49,7 @@ export default function Hero({ onOpenResumeModal }) {
             transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
           >
             {/* Live Availability Badge */}
-            <div className="hero-live-beacon">
-              <span className="beacon-pulse-ring">
-                <span className="beacon-core-dot" />
-              </span>
-              <span className="beacon-title">Available for Roles & Internships</span>
-              <span className="beacon-sep">/</span>
-              <span className="beacon-college">AITAM '28</span>
-            </div>
+           
 
             {/* Signature Headline */}
             <h1 className="hero-signature-heading">
@@ -72,12 +66,12 @@ export default function Hero({ onOpenResumeModal }) {
             {/* Modern Linear Metric Ribbon */}
             <div className="hero-metric-ribbon">
               <div className="ribbon-unit">
-                <span className="ribbon-value">04+</span>
-                <span className="ribbon-label">Full-Stack Apps</span>
+                <span className="ribbon-value">06</span>
+                <span className="ribbon-label">Web Projects</span>
               </div>
               <div className="ribbon-divider" />
               <div className="ribbon-unit">
-                <span className="ribbon-value">24+</span>
+                <span className="ribbon-value">07</span>
                 <span className="ribbon-label">GitHub Repos</span>
               </div>
               <div className="ribbon-divider" />

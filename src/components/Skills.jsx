@@ -59,13 +59,16 @@ export default function Skills() {
       fileName: 'frontend.jsx',
       icon: Code2,
       accentColor: '#22D3EE', // Cyan
-      badgeCount: 3,
-      importStatement: "import { HTML5, CSS3, React_js } from './frontend.jsx';",
-      description: 'Verified frontend libraries and web fundamentals from GitHub profile',
+      badgeCount: 6,
+      importStatement: "import { HTML5, CSS3, React_js, Tailwind_CSS, Framer_Motion, Vite } from './frontend.jsx';",
+      description: 'Verified frontend libraries, styling, animations, and build tools from GitHub repos',
       skills: [
         { name: 'HTML5', tag: 'Semantic Markup' },
         { name: 'CSS3', tag: 'Responsive Styling' },
-        { name: 'React.js', tag: 'Component Architecture' }
+        { name: 'React.js', tag: 'Component Architecture' },
+        { name: 'Tailwind CSS', tag: 'Utility-First UI' },
+        { name: 'Framer Motion', tag: '60fps Animations' },
+        { name: 'Vite', tag: 'Modern Build Tool' }
       ]
     },
     {
@@ -74,12 +77,13 @@ export default function Skills() {
       fileName: 'backend.js',
       icon: Terminal,
       accentColor: '#8B5CF6', // Electric Violet
-      badgeCount: 3,
-      importStatement: "import { Node_js, Express_js, MongoDB } from './backend.js';",
-      description: 'Server runtimes, REST frameworks, and NoSQL document store from GitHub profile',
+      badgeCount: 4,
+      importStatement: "import { Node_js, Express_js, MySQL, MongoDB } from './backend.js';",
+      description: 'Server runtimes, REST frameworks, and relational/NoSQL databases from GitHub profile & repos',
       skills: [
         { name: 'Node.js', tag: 'Backend Runtime' },
-        { name: 'Express.js', tag: 'Server Framework' },
+        { name: 'Express.js', tag: 'REST APIs' },
+        { name: 'MySQL', tag: 'Relational SQL' },
         { name: 'MongoDB', tag: 'NoSQL Database' }
       ]
     },
@@ -89,14 +93,16 @@ export default function Skills() {
       fileName: 'devtools.sh',
       icon: Box,
       accentColor: '#38BDF8', // Sky Blue
-      badgeCount: 4,
-      importStatement: "import { Git, GitHub, Git_Bash, VS_Code } from './devtools.sh';",
-      description: 'Version control, cloud collaboration, shell CLI, and modern IDE from GitHub profile',
+      badgeCount: 6,
+      importStatement: "import { Git, GitHub, Git_Bash, VS_Code, Docker, Vercel } from './devtools.sh';",
+      description: 'Version control, containers, cloud deployment, and modern IDE from GitHub profile & repos',
       skills: [
         { name: 'Git', tag: 'Version Control' },
         { name: 'GitHub', tag: 'Code Hosting' },
         { name: 'Git Bash', tag: 'CLI & Scripting' },
-        { name: 'VS Code', tag: 'Development IDE' }
+        { name: 'VS Code', tag: 'Development IDE' },
+        { name: 'Docker', tag: 'Containerization' },
+        { name: 'Vercel', tag: 'Cloud Deployment' }
       ]
     },
     {

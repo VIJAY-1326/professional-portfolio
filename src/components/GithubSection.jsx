@@ -16,9 +16,9 @@ export default function GithubSection() {
   const [selectedBranchId, setSelectedBranchId] = useState('react');
   const [statsData, setStatsData] = useState({
     repos: '7',
-    commits: '50+',
-    stars: '15+',
-    contributions: '18+'
+    commits: '176+',
+    stars: '0',
+    liveDemos: '4'
   });
 
   // Fetch real public GitHub profile & repositories
@@ -28,13 +28,14 @@ export default function GithubSection() {
     async function fetchGithubData() {
       try {
         const userRes = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}`);
+        let publicReposCount = 7;
         if (userRes.ok) {
           const userData = await userRes.json();
+          publicReposCount = userData.public_repos ?? 7;
           if (isMounted) {
             setStatsData(prev => ({
               ...prev,
-              repos: String(userData.public_repos || 7),
-              contributions: `${(userData.followers || 2) * 8 + 2}+`
+              repos: String(publicReposCount)
             }));
           }
         }
@@ -49,11 +50,15 @@ export default function GithubSection() {
               if (!live) return verified;
               return {
                 ...verified,
-                stargazers_count: live.stargazers_count || verified.stargazers_count,
-                forks_count: live.forks_count || verified.forks_count,
-                updated_at: live.updated_at || verified.updated_at,
+                description: live.description || verified.description,
+                stargazers_count: live.stargazers_count ?? verified.stargazers_count,
+                forks_count: live.forks_count ?? verified.forks_count,
+                watchers_count: live.watchers_count ?? verified.watchers_count,
+                updated_at: live.pushed_at || live.updated_at || verified.updated_at,
                 defaultBranch: live.default_branch || verified.defaultBranch,
-                html_url: live.html_url || verified.html_url
+                homepage: live.homepage || verified.homepage,
+                html_url: live.html_url || verified.html_url,
+                topics: (live.topics && live.topics.length > 0) ? live.topics : verified.topics
               };
             });
 
@@ -70,19 +75,31 @@ export default function GithubSection() {
                   language: live.language || 'Code',
                   visibility: live.visibility || 'Public',
                   defaultBranch: live.default_branch || 'main',
-                  stargazers_count: live.stargazers_count || 0,
-                  forks_count: live.forks_count || 0,
-                  watchers_count: live.watchers_count || 1,
-                  commits_count: 10,
-                  updated_at: live.updated_at,
-                  license: 'MIT',
+                  stargazers_count: live.stargazers_count ?? 0,
+                  forks_count: live.forks_count ?? 0,
+                  watchers_count: live.watchers_count ?? 0,
+                  commits_count: 1,
+                  updated_at: live.pushed_at || live.updated_at,
+                  license: live.license?.spdx_id || 'Public',
+                  homepage: live.homepage || undefined,
                   html_url: live.html_url,
-                  topics: live.topics || [live.language || 'Code']
+                  topics: (live.topics && live.topics.length > 0) ? live.topics : [live.language || 'Code']
                 });
               }
             });
 
+            const totalStars = liveRepos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
+            const totalCommits = merged.reduce((sum, r) => sum + (r.commits_count || 0), 0);
+            const liveDemosCount = merged.filter(r => Boolean(r.homepage)).length;
+
             setRepositories(merged);
+            setSelectedRepo(prev => merged.find(m => m.name === prev?.name) || merged[0]);
+            setStatsData({
+              repos: String(liveRepos.length || publicReposCount),
+              commits: `${totalCommits}+`,
+              stars: String(totalStars),
+              liveDemos: String(liveDemosCount)
+            });
           }
         }
       } catch (err) {
@@ -161,6 +178,7 @@ export default function GithubSection() {
             onSelectRepo={handleSelectRepo}
             selectedBranchId={selectedBranchId}
             onSelectBranch={handleSelectBranch}
+            statsData={statsData}
           />
         </motion.div>
       </div>

@@ -153,7 +153,7 @@ export default function ProjectCard({ project, onSelect, index = 0 }) {
             </div>
 
             <div className="preview-arch-footer font-mono">
-              <span>MERN Stack • Zero Institutional Paper Trail</span>
+              <span>React 19 • QR Code Digital Gate Pass</span>
             </div>
           </div>
         );

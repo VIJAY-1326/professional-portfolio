@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Github } from './Icons';
-import { FolderGit2, Star, GitFork, Layers, ExternalLink } from 'lucide-react';
+import { FolderGit2, Star, GitFork, GitCommit, Globe, Layers, ExternalLink } from 'lucide-react';
 import GitHubBranch from './GitHubBranch';
 import RepositoryCard from './RepositoryCard';
 import RepositoryDetails from './RepositoryDetails';
@@ -12,7 +12,8 @@ export default function GitHubTree({
   selectedRepo,
   onSelectRepo,
   selectedBranchId,
-  onSelectBranch
+  onSelectBranch,
+  statsData
 }) {
   const containerRef = useRef(null);
   const rootAnchorRef = useRef(null);
@@ -301,19 +302,19 @@ export default function GitHubTree({
           <div className="root-mini-stats-card">
             <div className="mini-stat-row text-cyan">
               <FolderGit2 size={13} />
-              <span>7 Repositories</span>
+              <span>{statsData?.repos ?? '7'} Repositories</span>
             </div>
             <div className="mini-stat-row text-amber">
-              <Star size={13} />
-              <span>15+ Stars</span>
+              <GitCommit size={13} />
+              <span>{statsData?.commits ?? '176+'} Commits</span>
             </div>
             <div className="mini-stat-row text-violet">
-              <GitFork size={13} />
-              <span>8+ Forks</span>
+              <Globe size={13} />
+              <span>{statsData?.liveDemos ?? '4'} Live Demos</span>
             </div>
             <div className="mini-stat-row text-emerald">
               <Layers size={13} />
-              <span>5 Categories</span>
+              <span>{branches.length} Categories</span>
             </div>
           </div>
         </div>
@@ -398,8 +399,8 @@ export default function GitHubTree({
           </div>
 
           <div className="mobile-author-stats">
-            <span className="mobile-stat-chip text-cyan">7 Repos</span>
-            <span className="mobile-stat-chip text-amber">15+ Stars</span>
+            <span className="mobile-stat-chip text-cyan">{statsData?.repos ?? '7'} Repos</span>
+            <span className="mobile-stat-chip text-amber">{statsData?.commits ?? '176+'} Commits</span>
           </div>
         </div>
 
@@ -483,11 +484,11 @@ export default function GitHubTree({
                       </span>
                       <span className="mobile-repo-metric">
                         <Star size={12} className="text-amber" />
-                        {repo.stargazers_count ?? 12}
+                        {repo.stargazers_count ?? 0}
                       </span>
                       <span className="mobile-repo-metric">
                         <GitFork size={12} className="text-cyan" />
-                        {repo.forks_count ?? 3}
+                        {repo.forks_count ?? 0}
                       </span>
                     </div>
 

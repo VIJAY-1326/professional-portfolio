@@ -36,11 +36,13 @@ export default function About({ onOpenResumeModal }) {
     ],
     flagshipSystems: [
       { name: "Restaura", stack: "React, Node.js, Express, MySQL, Docker" },
-      { name: "Hostel Outpass", stack: "Full-Stack Web Automation & Permissions" }
+      { name: "Hostel Outpass", stack: "React 19, Vite, Tailwind CSS, Framer Motion, QRCode" },
+      { name: "Restaurant App", stack: "React 19, Tailwind CSS, Axios (Vercel)" }
     ],
     github: {
       username: "VIJAY-1326",
       publicRepositories: 7,
+      totalCommits: "176+",
       profileUrl: "https://github.com/VIJAY-1326"
     },
     availability: "Immediate consideration for internships & software roles"
@@ -148,7 +150,7 @@ export default function About({ onOpenResumeModal }) {
                         I am an undergraduate student at <strong className="text-strong">Aditya Institute of Technology and Management (AITAM)</strong> in Tekkali, pursuing my B.Tech in <strong className="text-strong">Data Science (2024–2028)</strong>.
                       </p>
                       <p>
-                        My focus is engineering robust, production-grade applications rather than static prototypes. Through platforms like <strong className="text-strong">Restaura</strong> (a full-stack restaurant management system built with React, Node.js, Express, MySQL, and Docker) and the institutional <strong className="text-strong">Hostel Outpass</strong> automation system, I solve concrete operational challenges with clean, testable code.
+                        My focus is engineering robust, production-grade applications rather than static prototypes. Through platforms like <strong className="text-strong">Restaura</strong> (a full-stack restaurant management system built with React, Node.js, Express, MySQL, and Docker), the multi-role <strong className="text-strong">Hostel Outpass</strong> portal with QR pass verification, and live Vercel deployments like <strong className="text-strong">Restaurant App</strong>, I solve concrete operational challenges with clean, structured code.
                       </p>
                     </div>
 
@@ -251,11 +253,11 @@ export default function About({ onOpenResumeModal }) {
                 <div className="telemetry-metric-tile">
                   <div className="metric-header-row">
                     <span className="metric-indicator dot-cyan" />
-                    <span className="metric-tag">PRODUCTION</span>
+                    <span className="metric-tag">DEPLOYED</span>
                   </div>
-                  <div className="metric-hero-val">04+</div>
-                  <div className="metric-label">Full-Stack Systems</div>
-                  <div className="metric-caption">Shipped with React, Node.js & MySQL</div>
+                  <div className="metric-hero-val">04</div>
+                  <div className="metric-label">Live Web Apps</div>
+                  <div className="metric-caption">Hosted on Vercel &amp; GitHub Pages</div>
                 </div>
 
                 {/* Metric 2 */}
@@ -266,7 +268,7 @@ export default function About({ onOpenResumeModal }) {
                   </div>
                   <div className="metric-hero-val">07</div>
                   <div className="metric-label">GitHub Repositories</div>
-                  <div className="metric-caption">Verified public code & commits</div>
+                  <div className="metric-caption">176+ verified commits in 2026</div>
                 </div>
 
                 {/* Metric 3 */}

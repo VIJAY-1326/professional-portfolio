@@ -1,17 +1,19 @@
 /* =====================================================================
-   HeroPhoto3D — Executive Architectural Developer Showcase
-   Premium Luxury Aesthetic:
-   - Symmetrical, high-status glassmorphism bezel
-   - Deep obsidian shadows & specular light reflections
-   - Natural unclipped portrait framing (ZERO text overlays on the image)
-   - Smooth 3D parallax tilt & studio optical rim light
+   HeroPhoto3D — Modern Dual-Frame Architectural Portrait & Optical Scan
+   - Crisp slim gradient frame with 3D offset wireframe depth layer
+   - Large, unencumbered portrait (zero text clutter)
+   - Synchronized thin laser scan line:
+       • Top -> Bottom: reveals dramatic Black & White portrait
+       • Bottom -> Top: restores vibrant Color portrait
+   - Smooth 3D parallax tilt & specular glass glare
    ===================================================================== */
 
 .hero-exec-stage {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 410px;
   margin: 0 auto;
+  padding: 0 14px 14px 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -19,122 +21,241 @@
   user-select: none;
 }
 
-/* 1. Deep Optical Studio Ambient Backlight Aura */
+/* Soft Optical Backlight */
 .hero-exec-ambient-aura {
   position: absolute;
-  top: 45%;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 480px;
-  height: 480px;
+  width: 440px;
+  height: 440px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(34, 211, 238, 0.16) 0%, rgba(139, 92, 246, 0.12) 45%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(34, 211, 238, 0.16) 0%,
+    rgba(139, 92, 246, 0.14) 45%,
+    transparent 72%
+  );
   filter: blur(65px);
   pointer-events: none;
   z-index: 0;
 }
 
-/* 2. Precision Architectural Corner Reticles (Minimalist & High-Tech) */
-.exec-corner-mark {
-  position: absolute;
-  width: 14px;
-  height: 14px;
-  pointer-events: none;
-  z-index: 4;
-  opacity: 0.65;
-  transition: opacity 0.3s ease;
-}
-
-.hero-exec-stage:hover .exec-corner-mark {
-  opacity: 1;
-}
-
-.mark-tl {
-  top: -8px;
-  left: 4px;
-  border-top: 1.5px solid #22D3EE;
-  border-left: 1.5px solid #22D3EE;
-}
-
-.mark-tr {
-  top: -8px;
-  right: 4px;
-  border-top: 1.5px solid #8B5CF6;
-  border-right: 1.5px solid #8B5CF6;
-}
-
-.mark-bl {
-  bottom: 26px;
-  left: 4px;
-  border-bottom: 1.5px solid #22D3EE;
-  border-left: 1.5px solid #22D3EE;
-}
-
-.mark-br {
-  bottom: 26px;
-  right: 4px;
-  border-bottom: 1.5px solid #8B5CF6;
-  border-right: 1.5px solid #8B5CF6;
-}
-
-/* 3. The Executive 3D Glass Portrait Showcase */
+/* 3D Frame Assembly */
 .hero-exec-glass-card {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 390px;
-  aspect-ratio: 1 / 1.22;
-  border-radius: 26px;
-  padding: 1.5px;
-  background: linear-gradient(135deg, rgba(34, 211, 238, 0.55) 0%, rgba(139, 92, 246, 0.4) 50%, rgba(255, 255, 255, 0.08) 100%);
-  box-shadow: 
-    0 30px 80px -15px rgba(0, 0, 0, 0.95), 
-    0 0 35px rgba(34, 211, 238, 0.12);
-  transition: 
-    transform 0.14s ease-out, 
-    box-shadow 0.35s ease,
-    border-color 0.35s ease;
+  max-width: 376px;
+  aspect-ratio: 1 / 1.18;
+  border-radius: 24px;
+  transition: transform 0.16s cubic-bezier(0.2, 0.8, 0.2, 1);
   transform-style: preserve-3d;
   will-change: transform;
   cursor: pointer;
 }
 
-.hero-exec-glass-card.is-active {
-  box-shadow: 
-    0 38px 90px -15px rgba(0, 0, 0, 0.98), 
-    0 0 50px rgba(34, 211, 238, 0.25);
+/* Offset 3D Back Wireframe */
+.exec-back-frame {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(14px, 14px, -28px);
+  border-radius: 24px;
+  border: 1.5px solid rgba(34, 211, 238, 0.35);
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.06) 0%,
+    rgba(139, 92, 246, 0.08) 100%
+  );
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease;
+  pointer-events: none;
 }
 
-/* Inner Portrait Bevel */
-.exec-portrait-frame {
+.hero-exec-glass-card.is-active .exec-back-frame {
+  transform: translate3d(18px, 18px, -34px);
+  border-color: rgba(34, 211, 238, 0.6);
+}
+
+/* Slim Luminous Frame Rim */
+.exec-frame-rim {
   position: relative;
   width: 100%;
   height: 100%;
   border-radius: 24px;
-  overflow: hidden;
-  background: #04060A;
-  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.2);
+  padding: 2px;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.85) 0%,
+    rgba(255, 255, 255, 0.22) 45%,
+    rgba(139, 92, 246, 0.85) 100%
+  );
+  box-shadow:
+    0 28px 65px -15px rgba(0, 0, 0, 0.92),
+    0 0 32px rgba(34, 211, 238, 0.14);
+  transition: box-shadow 0.35s ease;
 }
 
-/* Unclipped High-Definition Portrait */
+.hero-exec-glass-card.is-active .exec-frame-rim {
+  box-shadow:
+    0 34px 80px -14px rgba(0, 0, 0, 0.96),
+    0 0 46px rgba(34, 211, 238, 0.26);
+}
+
+/* Inner Sleek Trim & Viewport */
+.exec-portrait-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  padding: 6px;
+  background: #060913;
+  overflow: hidden;
+}
+
+.exec-portrait-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #04060c;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+/* Shared Image Geometry */
 .exec-portrait-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 22% 30%;
+  object-position: 22% 28%;
   display: block;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .hero-exec-glass-card:hover .exec-portrait-image {
   transform: scale(1.035);
 }
 
-/* Natural Atmospheric Gradient Depth */
+/* Base Color Portrait */
+.exec-portrait-color {
+  position: relative;
+  z-index: 1;
+  filter: saturate(1.08) contrast(1.04);
+}
+
+/* Clipped Studio Black & White Layer */
+.exec-bw-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  will-change: clip-path;
+  animation: scanClipBW 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.exec-portrait-bw {
+  filter: grayscale(100%) contrast(1.2) brightness(1.02);
+}
+
+/* Synchronized Ultra-Thin Laser Scan Line */
+.exec-scan-line-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0%;
+  height: 0;
+  z-index: 4;
+  pointer-events: none;
+  will-change: top, opacity;
+  animation:
+    scanLinePosition 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite,
+    scanLineVisibility 5.6s ease-in-out infinite;
+}
+
+.exec-scan-line-core {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(34, 211, 238, 0.9) 14%,
+    #ffffff 50%,
+    rgba(139, 92, 246, 0.9) 86%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 10px rgba(34, 211, 238, 0.95),
+    0 0 22px rgba(139, 92, 246, 0.55);
+}
+
+.exec-scan-line-aura {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  height: 28px;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(34, 211, 238, 0.16) 44%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(139, 92, 246, 0.16) 56%,
+    transparent 100%
+  );
+}
+
+/*
+  Locked 5.6s Scan Cycle:
+  - 0%  -> 45%: Line sweeps Top (0%) -> Bottom (100%), revealing B&W behind it
+  - 45% -> 50%: Brief clean settle on full B&W
+  - 50% -> 95%: Line sweeps Bottom (100%) -> Top (0%), restoring Color behind it
+  - 95% -> 100%: Brief clean settle on full Color
+*/
+@keyframes scanClipBW {
+  0% {
+    clip-path: inset(0% 0% 100% 0%);
+  }
+  45%, 50% {
+    clip-path: inset(0% 0% 0% 0%);
+  }
+  95%, 100% {
+    clip-path: inset(0% 0% 100% 0%);
+  }
+}
+
+@keyframes scanLinePosition {
+  0% {
+    top: 0%;
+  }
+  45%, 50% {
+    top: 100%;
+  }
+  95%, 100% {
+    top: 0%;
+  }
+}
+
+@keyframes scanLineVisibility {
+  0%, 46%, 50%, 96%, 100% {
+    opacity: 0;
+  }
+  4%, 42%, 54%, 92% {
+    opacity: 1;
+  }
+}
+
+/* Soft Bottom Vignette */
 .exec-atmosphere-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(3, 5, 8, 0.55) 0%, transparent 35%);
+  z-index: 3;
+  background: linear-gradient(to top, rgba(3, 5, 8, 0.35) 0%, transparent 28%);
   pointer-events: none;
 }
 
@@ -143,129 +264,140 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  z-index: 3;
+  z-index: 5;
   mix-blend-mode: overlay;
   transition: opacity 0.3s ease;
 }
 
-/* 4. Minimalist Engineering Status Row */
-.hero-exec-status-row {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-top: 1.15rem;
-  font-family: var(--font-mono, monospace);
-  font-size: 0.72rem;
-  color: #64748B;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.status-dot-pulse {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #10B981;
-  box-shadow: 0 0 8px #10B981;
-  animation: pulseDot 2s infinite ease-in-out;
-}
-
-@keyframes pulseDot {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.35; transform: scale(0.75); }
-}
-
-.status-label-code {
-  color: #94A3B8;
-  font-weight: 600;
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .exec-bw-layer,
+  .exec-scan-line-wrap {
+    animation: none;
+  }
+  .exec-bw-layer {
+    clip-path: inset(0% 0% 100% 0%);
+  }
+  .exec-scan-line-wrap {
+    display: none;
+  }
 }
 
 /* =====================================================================
    RESPONSIVE MEDIA QUERIES (TABLET & MOBILE)
    ===================================================================== */
 
-/* 1. Tablet View (<= 1024px) */
 @media (max-width: 1024px) {
   .hero-exec-stage {
-    max-width: 380px;
-    margin-top: 1rem;
+    max-width: 365px;
+    padding: 0 12px 12px 0;
+    margin-top: 0.5rem;
   }
 
   .hero-exec-glass-card {
-    max-width: 350px;
-    border-radius: 24px;
+    max-width: 340px;
+    border-radius: 22px;
+  }
+
+  .exec-back-frame,
+  .exec-frame-rim {
+    border-radius: 22px;
   }
 
   .exec-portrait-frame {
-    border-radius: 22px;
+    border-radius: 20px;
+    padding: 5px;
+  }
+
+  .exec-portrait-viewport {
+    border-radius: 15px;
+  }
+
+  .exec-back-frame {
+    transform: translate3d(12px, 12px, -24px);
   }
 }
 
-/* 2. Mobile View (<= 768px) */
 @media (max-width: 768px) {
   .hero-exec-stage {
-    max-width: 310px;
+    max-width: 300px;
+    padding: 0 10px 10px 0;
   }
 
   .hero-exec-ambient-aura {
-    width: 340px;
-    height: 340px;
+    width: 310px;
+    height: 310px;
   }
 
   .hero-exec-glass-card {
-    max-width: 285px;
+    max-width: 280px;
+    border-radius: 20px;
+  }
+
+  .exec-back-frame,
+  .exec-frame-rim {
     border-radius: 20px;
   }
 
   .exec-portrait-frame {
     border-radius: 18px;
+    padding: 5px;
   }
 
-  .hero-exec-status-row {
-    font-size: 0.64rem;
+  .exec-portrait-viewport {
+    border-radius: 13px;
+  }
+
+  .exec-back-frame {
+    transform: translate3d(10px, 10px, -20px);
   }
 }
 
-/* 3. Compact Mobile (<= 480px) */
 @media (max-width: 480px) {
   .hero-exec-stage {
-    max-width: 275px;
+    max-width: 268px;
+    padding: 0 8px 8px 0;
   }
 
   .hero-exec-glass-card {
-    max-width: 255px;
-    border-radius: 18px;
+    max-width: 252px;
   }
 
-  .exec-portrait-frame {
-    border-radius: 16px;
+  .exec-back-frame {
+    transform: translate3d(8px, 8px, -16px);
   }
 }
 
 /* =====================================================================
    Light Theme Overrides
    ===================================================================== */
-:root[data-theme='light'] .hero-exec-glass-card {
-  background: linear-gradient(135deg, rgba(2, 132, 199, 0.6) 0%, rgba(124, 58, 237, 0.4) 50%, rgba(15, 23, 42, 0.08) 100%);
-  box-shadow: 
-    0 20px 50px -10px rgba(15, 23, 42, 0.14), 
-    0 0 35px rgba(2, 132, 199, 0.15);
+:root[data-theme='light'] .exec-back-frame {
+  border-color: rgba(2, 132, 199, 0.35);
+  background: linear-gradient(
+    135deg,
+    rgba(2, 132, 199, 0.08) 0%,
+    rgba(124, 58, 237, 0.08) 100%
+  );
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+}
+
+:root[data-theme='light'] .exec-frame-rim {
+  background: linear-gradient(
+    135deg,
+    rgba(2, 132, 199, 0.85) 0%,
+    rgba(15, 23, 42, 0.14) 45%,
+    rgba(124, 58, 237, 0.85) 100%
+  );
+  box-shadow:
+    0 24px 55px -15px rgba(15, 23, 42, 0.22),
+    0 0 28px rgba(2, 132, 199, 0.14);
 }
 
 :root[data-theme='light'] .exec-portrait-frame {
-  background: #FFFFFF;
+  background: #ffffff;
 }
 
-:root[data-theme='light'] .mark-tl,
-:root[data-theme='light'] .mark-bl {
-  border-color: #0284C7;
-}
-
-:root[data-theme='light'] .mark-tr,
-:root[data-theme='light'] .mark-br {
-  border-color: #7C3AED;
-}
-
-:root[data-theme='light'] .status-label-code {
-  color: #475569;
+:root[data-theme='light'] .exec-portrait-viewport {
+  background: #f8fafc;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.08);
 }

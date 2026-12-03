@@ -1,13 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FolderGit2, GitBranch, Star, Users } from 'lucide-react';
+import { FolderGit2, GitBranch, Star, Globe } from 'lucide-react';
 
 export default function GitHubStats({ statsData }) {
   const statCards = [
     {
       id: 'repos',
       icon: FolderGit2,
-      value: statsData?.repos || '24+',
+      value: statsData?.repos ?? '7',
       label: 'Repositories',
       accentColor: '#22D3EE', // Cyan
       borderColor: 'rgba(34, 211, 238, 0.4)',
@@ -16,7 +16,7 @@ export default function GitHubStats({ statsData }) {
     {
       id: 'commits',
       icon: GitBranch,
-      value: statsData?.commits || '56+',
+      value: statsData?.commits ?? '176+',
       label: 'Commits',
       accentColor: '#8B5CF6', // Violet
       borderColor: 'rgba(139, 92, 246, 0.4)',
@@ -25,17 +25,17 @@ export default function GitHubStats({ statsData }) {
     {
       id: 'stars',
       icon: Star,
-      value: statsData?.stars || '120+',
+      value: statsData?.stars ?? '0',
       label: 'Stars',
       accentColor: '#F59E0B', // Gold / Amber
       borderColor: 'rgba(245, 158, 11, 0.4)',
       glowColor: 'rgba(245, 158, 11, 0.2)'
     },
     {
-      id: 'contributions',
-      icon: Users,
-      value: statsData?.contributions || '18+',
-      label: 'Contributions',
+      id: 'liveDemos',
+      icon: Globe,
+      value: statsData?.liveDemos ?? '4',
+      label: 'Live Sites',
       accentColor: '#10B981', // Emerald
       borderColor: 'rgba(16, 185, 129, 0.4)',
       glowColor: 'rgba(16, 185, 129, 0.2)'

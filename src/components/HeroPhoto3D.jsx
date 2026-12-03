@@ -3,20 +3,24 @@ import heroImg from '../assets/vijay-hero.jpg';
 import './HeroPhoto3D.css';
 
 /**
- * HeroPhoto3D — Executive Architectural Developer Showcase
- * Professional & Premium Luxury Design:
- *  - Symmetrical, high-status glassmorphism frame with bevel illumination
- *  - Natural, unclipped high-definition portrait framing
- *  - Interactive 3D Parallax Tilt with cursor-following physics (rotateX, rotateY)
- *  - Dynamic cursor specular light sheen (glass reflection)
- *  - Precision architectural corner reticles (+) & ambient studio optical aura
- *  - ZERO text overlays on the image (Clean, Pure, Professional)
+ * HeroPhoto3D — Modern Architectural Dual-Frame Portrait with Optical Scan
+ * - Sleek slim metallic-gradient frame with a 3D parallax offset wireframe behind it
+ * - Zero text clutter or bulky borders — large, crisp, editorial portrait
+ * - Continuous thin laser scan line sweeping top-to-bottom & bottom-to-top:
+ *     • Top → Bottom pass reveals high-contrast Black & White portrait
+ *     • Bottom → Top pass restores vibrant Full-Color portrait
+ * - Interactive 3D parallax tilt & subtle glass glare on hover
  */
 export default function HeroPhoto3D() {
   const containerRef = useRef(null);
-  const [tilt, setTilt] = useState({ rotX: 0, rotY: 0, glareX: 50, glareY: 50, isHovered: false });
+  const [tilt, setTilt] = useState({
+    rotX: 0,
+    rotY: 0,
+    glareX: 50,
+    glareY: 50,
+    isHovered: false,
+  });
 
-  // Smooth Interactive 3D Parallax Tilt Handler
   const handleMouseMove = useCallback((e) => {
     if (!containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
@@ -26,9 +30,8 @@ export default function HeroPhoto3D() {
     const x = (clientX - (rect.left + rect.width / 2)) / (rect.width / 2);
     const y = (clientY - (rect.top + rect.height / 2)) / (rect.height / 2);
 
-    // Subtle, executive tilt angles (max +/- 8.5 degrees)
-    const rotY = Math.max(-10, Math.min(10, x * 8.5));
-    const rotX = Math.max(-10, Math.min(10, -y * 8.5));
+    const rotY = Math.max(-9, Math.min(9, x * 7.5));
+    const rotX = Math.max(-9, Math.min(9, -y * 7.5));
     const glareX = Math.max(0, Math.min(100, ((clientX - rect.left) / rect.width) * 100));
     const glareY = Math.max(0, Math.min(100, ((clientY - rect.top) / rect.height) * 100));
 
@@ -40,58 +43,66 @@ export default function HeroPhoto3D() {
   }, []);
 
   return (
-    <div 
-      className="hero-exec-stage" 
+    <div
+      className="hero-exec-stage"
       ref={containerRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      {/* 1. Deep Optical Studio Ambient Backlight Aura */}
+      {/* Ambient Optical Backlight */}
       <div className="hero-exec-ambient-aura" aria-hidden="true" />
 
-      {/* 2. Precision Architectural Corner Reticles (Minimalist & High-Tech) */}
-      <div className="exec-corner-mark mark-tl" aria-hidden="true" />
-      <div className="exec-corner-mark mark-tr" aria-hidden="true" />
-      <div className="exec-corner-mark mark-bl" aria-hidden="true" />
-      <div className="exec-corner-mark mark-br" aria-hidden="true" />
-
-      {/* 3. The Executive 3D Glass Portrait Showcase (Pure Photo, Zero Clutter) */}
-      <div 
+      {/* 3D Interactive Frame Assembly */}
+      <div
         className={`hero-exec-glass-card ${tilt.isHovered ? 'is-active' : ''}`}
         style={{
-          transform: `perspective(1200px) rotateX(${tilt.rotX}deg) rotateY(${tilt.rotY}deg) scale3d(${tilt.isHovered ? 1.018 : 1}, ${tilt.isHovered ? 1.018 : 1}, 1)`
+          transform: `perspective(1200px) rotateX(${tilt.rotX}deg) rotateY(${tilt.rotY}deg) scale3d(${tilt.isHovered ? 1.02 : 1}, ${tilt.isHovered ? 1.02 : 1}, 1)`,
         }}
       >
-        {/* Luxury Multi-layer Illuminated Bevel */}
-        <div className="exec-glass-border-glow" aria-hidden="true" />
+        {/* Layered Architectural Offset Frame */}
+        <div className="exec-back-frame" aria-hidden="true" />
 
-        {/* Unclipped High-Definition Portrait */}
-        <div className="exec-portrait-frame">
-          <img 
-            src={heroImg} 
-            alt="Malla Vijay Sai - Full-Stack Developer" 
-            className="exec-portrait-image" 
-          />
+        {/* Slim Sculpted Trim & Portrait Viewport */}
+        <div className="exec-frame-rim">
+          <div className="exec-portrait-frame">
+            <div className="exec-portrait-viewport">
+              {/* Base Layer: Full-Color Portrait (revealed bottom -> top) */}
+              <img
+                src={heroImg}
+                alt="Malla Vijay Sai - Full-Stack Developer"
+                className="exec-portrait-image exec-portrait-color"
+              />
 
-          {/* Natural Atmospheric Gradient Depth */}
-          <div className="exec-atmosphere-gradient" aria-hidden="true" />
+              {/* Clipped Overlay: High-Contrast B&W Portrait (revealed top -> bottom) */}
+              <div className="exec-bw-layer" aria-hidden="true">
+                <img
+                  src={heroImg}
+                  alt=""
+                  className="exec-portrait-image exec-portrait-bw"
+                />
+              </div>
 
-          {/* Interactive Specular Glare Sheen */}
-          <div 
-            className="exec-specular-glare" 
-            style={{
-              background: `radial-gradient(circle at ${tilt.glareX}% ${tilt.glareY}%, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.05) 35%, transparent 65%)`,
-              opacity: tilt.isHovered ? 1 : 0
-            }}
-            aria-hidden="true"
-          />
+              {/* Synchronized Thin Optical Scan Line */}
+              <div className="exec-scan-line-wrap" aria-hidden="true">
+                <div className="exec-scan-line-aura" />
+                <div className="exec-scan-line-core" />
+              </div>
+
+              {/* Subtle Edge Vignette */}
+              <div className="exec-atmosphere-gradient" aria-hidden="true" />
+
+              {/* Interactive Glass Specular Sheen */}
+              <div
+                className="exec-specular-glare"
+                style={{
+                  background: `radial-gradient(circle at ${tilt.glareX}% ${tilt.glareY}%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.04) 36%, transparent 65%)`,
+                  opacity: tilt.isHovered ? 1 : 0,
+                }}
+                aria-hidden="true"
+              />
+            </div>
+          </div>
         </div>
-      </div>
-
-      {/* 4. Minimalist Engineering Status Bar */}
-      <div className="hero-exec-status-row" aria-hidden="true">
-        <span className="status-dot-pulse" />
-        <span className="status-label-code">VIJAY SAI FULL-STACK DEVELOPER</span>
       </div>
     </div>
   );

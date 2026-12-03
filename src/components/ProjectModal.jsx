@@ -174,7 +174,7 @@ export default function ProjectModal({ project, onClose }) {
           </h3>
 
           <p style={{ fontSize: '1.025rem', color: theme === 'light' ? '#475569' : '#cbd5e1', lineHeight: 1.7 }}>
-            {project.fullDescription || project.description}
+            {project.fullDescription || project.detailedDescription || project.description}
           </p>
         </div>
 
@@ -209,7 +209,7 @@ export default function ProjectModal({ project, onClose }) {
             Technology Stack
           </h4>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-            {project.technologies.map((tech) => (
+            {(project.modalTechnologies || project.technologies).map((tech) => (
               <span
                 key={tech}
                 style={{

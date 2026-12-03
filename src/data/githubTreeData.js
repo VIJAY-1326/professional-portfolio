@@ -64,25 +64,25 @@ export const VERIFIED_REPOSITORIES = [
     language: 'JavaScript',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 5,
-    forks_count: 2,
-    watchers_count: 10,
-    commits_count: 36,
-    updated_at: '2026-10-12T20:07:47Z',
-    license: 'MIT',
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 6,
+    updated_at: '2026-10-10T20:07:47Z',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/restaura`,
-    topics: ['React', 'Framer Motion', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL', 'Docker'],
+    topics: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL 8.0', 'Docker'],
     languagesBreakdown: [
-      { name: 'JavaScript', percent: 74, color: '#F1E05A' },
-      { name: 'CSS', percent: 18, color: '#22D3EE' },
-      { name: 'HTML', percent: 8, color: '#E34C26' }
+      { name: 'JavaScript', percent: 98, color: '#F1E05A' },
+      { name: 'CSS', percent: 1, color: '#22D3EE' },
+      { name: 'HTML / Docker', percent: 1, color: '#E34C26' }
     ],
     features: [
-      'Modern, responsive dining and reservation platform',
-      'Smooth interactive catalog with Framer Motion animations',
-      'Decoupled Node.js REST API with automated MySQL schema migrations',
-      'Secure JWT authentication and administrative dashboard',
-      'Multi-container Docker & Docker Compose setup'
+      'Gastronomic menu with dietary filters, keyword search & price sorting',
+      '6-stage live order tracking timeline from placement to delivery',
+      'Executive Administration Portal with CRUD catalog and revenue summaries',
+      'Decoupled Node.js/Express REST API with relational MySQL 8.0 persistence',
+      'Multi-container Docker, Docker Compose, Railway & Render deployment configs'
     ]
   },
   {
@@ -90,29 +90,29 @@ export const VERIFIED_REPOSITORIES = [
     name: 'restaurant-application',
     fullName: `${GITHUB_USERNAME}/restaurant-application`,
     category: 'react',
-    description: 'Interactive restaurant web application with dynamic food catalogs and modern frontend UI, deployed live on Vercel.',
+    description: 'Interactive restaurant storefront with Menu, Cart, Checkout, Wishlist & Orders pages, deployed live on Vercel.',
     language: 'CSS',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 3,
-    forks_count: 1,
-    watchers_count: 8,
-    commits_count: 24,
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 10,
     updated_at: '2026-11-06T03:47:05Z',
-    license: 'MIT',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/restaurant-application`,
     homepage: 'https://restaurant-application-phi-six.vercel.app',
-    topics: ['React', 'Vite', 'CSS3', 'Vercel', 'UI Design', 'Frontend'],
+    topics: ['React 19', 'Vite 8', 'Tailwind CSS', 'Framer Motion', 'Axios', 'Vercel'],
     languagesBreakdown: [
-      { name: 'CSS', percent: 58, color: '#22D3EE' },
-      { name: 'JavaScript', percent: 32, color: '#F1E05A' },
-      { name: 'HTML', percent: 10, color: '#E34C26' }
+      { name: 'CSS', percent: 54, color: '#22D3EE' },
+      { name: 'JavaScript', percent: 45, color: '#F1E05A' },
+      { name: 'HTML', percent: 1, color: '#E34C26' }
     ],
     features: [
-      'Interactive culinary dining catalog with fast Vite build setup',
-      'Modular React components with custom CSS styling',
-      'Live cloud deployment configured on Vercel',
-      'Optimized lightweight bundle for high mobile performance'
+      'Complete commerce pages: Home, Menu, Cart, Checkout, OrderSuccess & MyOrders',
+      'User Wishlist, Profile, Login, Register, and Forgot Password flows',
+      'React Router v7 navigation with Axios API layer and Framer Motion UI',
+      'Live cloud deployment configured on Vercel'
     ]
   },
   {
@@ -120,28 +120,27 @@ export const VERIFIED_REPOSITORIES = [
     name: 'Hostel_Outpass',
     fullName: `${GITHUB_USERNAME}/Hostel_Outpass`,
     category: 'javascript',
-    description: 'Institutional hostel permission automation system with student submission and faculty digital clearance workflow.',
+    description: 'Multi-role campus hostel outpass management system with React 19, Tailwind CSS v4, Framer Motion & QR code passes.',
     language: 'JavaScript',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 4,
-    forks_count: 1,
-    watchers_count: 9,
-    commits_count: 28,
-    updated_at: '2026-11-03T08:56:03Z',
-    license: 'MIT',
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 76,
+    updated_at: '2026-12-03T06:00:36Z',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/Hostel_Outpass`,
-    topics: ['JavaScript', 'React.js', 'Express.js', 'MongoDB', 'Node.js', 'Role-Based Auth'],
+    topics: ['React 19', 'Vite 8', 'Tailwind CSS v4', 'Framer Motion', 'React Router', 'QRCode.react'],
     languagesBreakdown: [
-      { name: 'JavaScript', percent: 82, color: '#F1E05A' },
-      { name: 'CSS', percent: 12, color: '#8B5CF6' },
-      { name: 'HTML', percent: 6, color: '#E34C26' }
+      { name: 'JavaScript', percent: 99, color: '#F1E05A' },
+      { name: 'HTML / CSS', percent: 1, color: '#8B5CF6' }
     ],
     features: [
-      'Role-based workflow (Student, Warden, Gate Security)',
-      'Digital pass generation with timestamp verification',
-      'Real-time status tracking for clearance applications',
-      'Eliminates institutional paper gate-passes'
+      'Six dedicated role portals: Student, Caretaker, Hostel Admin, Security, Super Admin & Public',
+      'Scannable QR code digital outpass generation via qrcode.react',
+      'Animated page transitions and interactive UI powered by Framer Motion',
+      'Replaces manual paper gate-passes across institutional hostel workflows'
     ]
   },
   {
@@ -149,29 +148,29 @@ export const VERIFIED_REPOSITORIES = [
     name: 'professional-portfolio',
     fullName: `${GITHUB_USERNAME}/professional-portfolio`,
     category: 'uiexperiments',
-    description: 'Modern, responsive personal developer portfolio featuring interactive components, animated showcases, and cloud deployment.',
+    description: 'Interactive 3D developer portfolio with React 19, Vite, Framer Motion, Three.js, and live GitHub API sync.',
     language: 'JavaScript',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 4,
-    forks_count: 1,
-    watchers_count: 12,
-    commits_count: 32,
-    updated_at: '2026-11-06T06:11:21Z',
-    license: 'MIT',
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 6,
+    updated_at: '2026-11-06T12:09:29Z',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/professional-portfolio`,
     homepage: 'https://professional-portfolio-beta-seven.vercel.app',
-    topics: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Portfolio', 'Vercel'],
+    topics: ['React 19', 'Vite 8', 'Framer Motion', 'Three.js', 'Portfolio', 'Vercel'],
     languagesBreakdown: [
-      { name: 'JavaScript', percent: 78, color: '#14B8A6' },
-      { name: 'CSS', percent: 16, color: '#22D3EE' },
-      { name: 'HTML', percent: 6, color: '#E34C26' }
+      { name: 'JavaScript', percent: 60, color: '#14B8A6' },
+      { name: 'CSS', percent: 39, color: '#22D3EE' },
+      { name: 'HTML', percent: 1, color: '#E34C26' }
     ],
     features: [
-      'Fluid 60fps animations with Framer Motion',
+      '3D curved panoramic project carousel and Three.js / Canvas visuals',
       'Interactive GitHub repository explorer with live Bezier connections',
-      'Light and Dark dual theme support with adaptive color contrast',
-      'Seamless multi-platform Vercel cloud deployment'
+      'VS Code-inspired sticky IDE skills explorer and embedded PDF resume viewer',
+      'Light and Dark dual theme support deployed live on Vercel'
     ]
   },
   {
@@ -179,28 +178,28 @@ export const VERIFIED_REPOSITORIES = [
     name: 'blisswebsite.io',
     fullName: `${GITHUB_USERNAME}/blisswebsite.io`,
     category: 'webdev',
-    description: 'Modern, responsive multi-section corporate showcase website featuring service tiers, responsive design, and CSS layouts.',
+    description: 'Modern, responsive multi-section corporate showcase website featuring service tiers, portfolio, and CSS Grid/Flexbox layouts.',
     language: 'CSS',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 3,
-    forks_count: 1,
-    watchers_count: 8,
-    commits_count: 18,
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 4,
     updated_at: '2026-08-22T06:09:44Z',
-    license: 'MIT',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/blisswebsite.io`,
-    topics: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Flexbox', 'CSS Grid'],
+    homepage: 'https://vijay-1326.github.io/blisswebsite.io/',
+    topics: ['HTML5', 'CSS3', 'Responsive Design', 'Flexbox', 'CSS Grid', 'GitHub Pages'],
     languagesBreakdown: [
       { name: 'CSS', percent: 56, color: '#EC4899' },
-      { name: 'HTML', percent: 34, color: '#E34C26' },
-      { name: 'JavaScript', percent: 10, color: '#F1E05A' }
+      { name: 'HTML', percent: 44, color: '#E34C26' }
     ],
     features: [
       'Responsive multi-viewport corporate presentation',
       'Custom SVG graphics and modern typography hierarchy',
       'Transparent multi-tier pricing table with highlighted plans',
-      'Optimized performance and zero-dependency core'
+      'Zero-dependency static build hosted on GitHub Pages'
     ]
   },
   {
@@ -208,27 +207,26 @@ export const VERIFIED_REPOSITORIES = [
     name: 'basic-portfolio',
     fullName: `${GITHUB_USERNAME}/basic-portfolio`,
     category: 'webdev',
-    description: 'First-generation responsive personal portfolio exploring clean web layout design, live on GitHub Pages.',
+    description: 'First-generation responsive personal portfolio built with semantic HTML5 and CSS3, live on GitHub Pages.',
     language: 'CSS',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 2,
-    forks_count: 1,
-    watchers_count: 6,
-    commits_count: 14,
+    stargazers_count: 0,
+    forks_count: 0,
+    watchers_count: 0,
+    commits_count: 12,
     updated_at: '2026-11-04T07:07:16Z',
-    license: 'MIT',
+    license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/basic-portfolio`,
     homepage: 'https://vijay-1326.github.io/basic-portfolio/',
     topics: ['HTML5', 'CSS3', 'Portfolio', 'GitHub Pages', 'Responsive'],
     languagesBreakdown: [
-      { name: 'CSS', percent: 64, color: '#EC4899' },
-      { name: 'HTML', percent: 28, color: '#E34C26' },
-      { name: 'JavaScript', percent: 8, color: '#F1E05A' }
+      { name: 'CSS', percent: 70, color: '#EC4899' },
+      { name: 'HTML', percent: 30, color: '#E34C26' }
     ],
     features: [
-      'Early milestone foundational web engineering project',
-      'Pure CSS layout structuring and responsive media queries',
+      'Foundational web engineering portfolio project',
+      'Pure HTML5 & CSS3 layout structuring and responsive media queries',
       'Deployed publicly to GitHub Pages hosting',
       'Interactive navigation and personal project presentation'
     ]
@@ -238,70 +236,70 @@ export const VERIFIED_REPOSITORIES = [
     name: 'VIJAY-1326',
     fullName: `${GITHUB_USERNAME}/VIJAY-1326`,
     category: 'other',
-    description: 'Special GitHub Profile configuration repository showcasing bio, tech stack badges, and development roadmap.',
+    description: 'GitHub Profile README repository featuring developer arsenal, learning roadmap, 3D contribution graph, and analytics.',
     language: 'Markdown',
     visibility: 'Public',
     defaultBranch: 'main',
-    stargazers_count: 2,
+    stargazers_count: 0,
     forks_count: 0,
-    watchers_count: 5,
-    commits_count: 12,
-    updated_at: '2026-08-26T05:35:39Z',
+    watchers_count: 0,
+    commits_count: 62,
+    updated_at: '2026-12-02T20:02:29Z',
     license: 'Public',
     html_url: `https://github.com/${GITHUB_USERNAME}/VIJAY-1326`,
-    topics: ['Profile Readme', 'Markdown', 'Badges', 'Open Source', 'GitHub Stats'],
+    topics: ['Profile Readme', 'Markdown', 'Shields Badges', '3D Contrib', 'GitHub Analytics'],
     languagesBreakdown: [
       { name: 'Markdown', percent: 92, color: '#F59E0B' },
       { name: 'SVG', percent: 8, color: '#38BDF8' }
     ],
     features: [
-      'Personal developer branding and introduction',
-      'Dynamic shields.io tech stack badges',
-      'Learning path and continuous engineering goals',
-      'Social touchpoints and contact coordinates'
+      'Developer Arsenal across C, C++, Java, JavaScript, MERN, Power BI & Figma',
+      'Currently Learning roadmap (React, Node.js, Express, MongoDB, REST APIs)',
+      'Automated 3D night-view contribution graph and streak analytics',
+      'Social touchpoints and collaboration goals'
     ]
   }
 ];
 
 export const VERIFIED_README_CACHE = {
-  restaura: `# Personal Portfolio & Platform — RESTAURA
-A modern, responsive and animated full-stack application crafted with React 18, Vite, Express, and MySQL. Showcases high-throughput dining operations, interactive food catalogs, and secure role authorization.
+  restaura: `# RESTAURA - Full-Stack Restaurant Ordering & Management Platform
+An elevated culinary ordering and management system featuring a modern React client, Express API, relational MySQL 8.0 persistence, and Docker containerization.
 
 ### Key Architecture & Features
-- **Frontend Architecture**: React 18 with Vite, Tailwind CSS, Lucide icons, and Framer Motion transitions.
-- **REST Backend Engine**: Node.js and Express.js REST API on port 5005 with structured controllers.
+- **Frontend Architecture**: React 18 with Vite, Tailwind CSS, Lucide icons, and React Router.
+- **REST Backend Engine**: Node.js and Express.js REST API with structured controllers.
 - **Relational Persistence**: MySQL 8.0 schema with foreign key constraints and automated seeding.
-- **DevOps**: Multi-service Docker and Docker Compose environment configurations.`,
+- **DevOps**: Multi-service Docker, Docker Compose, Railway, and Render configurations.`,
 
   'restaurant-application': `# Restaurant Application — Live on Vercel
-A sleek, responsive restaurant web application featuring dynamic food menus, intuitive UI components, and modern frontend design.
+A responsive restaurant web application built with React 19, Vite, Tailwind CSS, Framer Motion, and Axios.
 
 ### Live Demo & Details
 - **Live URL**: https://restaurant-application-phi-six.vercel.app
-- **Stack**: React, Vite, CSS3
-- **Features**: Fast client-side rendering, responsive menu categories, clean layout.`,
+- **Stack**: React 19, Vite 8, Tailwind CSS v4, Framer Motion, React Router, Axios
+- **Features**: Home, Menu, Cart, Checkout, OrderSuccess, MyOrders, Wishlist & Auth flows.`,
 
-  Hostel_Outpass: `# Hostel Outpass Clearance System
-A web-based permission workflow platform developed to automate residential clearance slips for university campuses.
+  Hostel_Outpass: `# Hostel Outpass Management System
+A multi-role campus hostel outpass workflow platform engineered with React 19, Vite, Tailwind CSS v4, Framer Motion, and qrcode.react.
 
 ### Key Highlights
-- **Role-Based Auth**: Distinct portals for Students, Wardens, and Security Checkpoints.
-- **Digital Clearance**: Instant verification stamps replacing manual paper records.
-- **Audit History**: Complete departure and return logging.`,
+- **6 Role Portals**: Student, Caretaker, Hostel Admin, Security, Super Admin, and Public.
+- **QR Code Passes**: Scannable digital outpass generation via qrcode.react.
+- **Active Development**: 76+ commits with continuous UI and portal enhancements.`,
 
   'professional-portfolio': `# Professional Developer Portfolio
-Modern, animated web developer portfolio showcase engineered with React 18, Vite, and Framer Motion.
+Interactive 3D developer portfolio engineered with React 19, Vite, Framer Motion, and Three.js.
 
 ### Highlights
 - **Live URL**: https://professional-portfolio-beta-seven.vercel.app
-- **Key Features**: Interactive GitHub explorer, dual theme system, fluid 60fps animations.`,
+- **Key Features**: 3D curved project carousel, VS Code IDE skills explorer, live GitHub API tree, dual theme system.`,
 
   'blisswebsite.io': `# Bliss Commercial Web Platform
 A modern multi-section responsive corporate portal engineered for service presentation, pricing catalogs, and client engagement.
 
 ### Key Highlights
-- **Semantic HTML5 & Responsive Grid**: Optimized across mobile, tablet, and desktop viewports.
-- **Performance**: High Lighthouse scores with clean semantic styling and zero framework bloat.`,
+- **Live URL**: https://vijay-1326.github.io/blisswebsite.io/
+- **Performance**: Zero-dependency semantic HTML5 & CSS3 Grid/Flexbox hosted on GitHub Pages.`,
 
   'basic-portfolio': `# Basic Personal Portfolio — Live on GitHub Pages
 First-generation portfolio website built with semantic HTML5 and responsive CSS3.
@@ -311,9 +309,9 @@ First-generation portfolio website built with semantic HTML5 and responsive CSS3
 - **Focus**: Responsive navigation, mobile adaptability, clean structure.`,
 
   'VIJAY-1326': `# 👋 Hi, I'm Vijay Sai Malla
-### Full-Stack Developer • B.Tech Data Science Undergraduate
+### Software Developer • UI/UX Enthusiast • B.Tech Data Science Undergraduate
 
-Passionate undergraduate at Aditya Institute of Technology and Management (AITAM). Building responsive, high-performance web systems with modern React, Node.js, Express, and MySQL.`
+B.Tech student at Aditya Institute of Technology and Management (AITAM). Aspiring Full-Stack Developer building with C, C++, Java, JavaScript, MERN Stack, Figma, and Power BI.`
 };
 
 /**

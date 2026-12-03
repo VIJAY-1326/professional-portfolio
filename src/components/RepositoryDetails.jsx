@@ -96,25 +96,25 @@ export default function RepositoryDetails({ repo }) {
       <div className="details-stats-bar">
         <div className="detail-stat-item">
           <Star size={15} className="text-amber-400" />
-          <span className="detail-stat-val">{repo.stargazers_count ?? 12}</span>
+          <span className="detail-stat-val">{repo.stargazers_count ?? 0}</span>
           <span className="detail-stat-lbl">Stars</span>
         </div>
 
         <div className="detail-stat-item">
           <GitFork size={15} className="text-cyan-400" />
-          <span className="detail-stat-val">{repo.forks_count ?? 3}</span>
+          <span className="detail-stat-val">{repo.forks_count ?? 0}</span>
           <span className="detail-stat-lbl">Forks</span>
         </div>
 
         <div className="detail-stat-item">
           <Eye size={15} className="text-blue-400" />
-          <span className="detail-stat-val">{repo.watchers_count ?? 24}</span>
+          <span className="detail-stat-val">{repo.watchers_count ?? 0}</span>
           <span className="detail-stat-lbl">Watchers</span>
         </div>
 
         <div className="detail-stat-item">
           <GitCommit size={15} className="text-violet-400" />
-          <span className="detail-stat-val">{repo.commits_count ?? 56}</span>
+          <span className="detail-stat-val">{repo.commits_count ?? 1}</span>
           <span className="detail-stat-lbl">Commits</span>
         </div>
       </div>
@@ -155,16 +155,33 @@ export default function RepositoryDetails({ repo }) {
           </div>
         </div>
 
-        {/* Primary View on GitHub Button */}
-        <a
-          href={repo.html_url || `https://github.com/${GITHUB_USERNAME}/${repo.name}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-view-github"
-        >
-          <span>View on GitHub</span>
-          <ExternalLink size={15} />
-        </a>
+        {/* Primary View on GitHub & Live Demo Actions */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
+          {repo.homepage && (
+            <a
+              href={repo.homepage}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-view-github"
+              style={{
+                background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(6, 182, 212, 0.22))',
+                borderColor: 'rgba(16, 185, 129, 0.5)'
+              }}
+            >
+              <span>Live Demo</span>
+              <ExternalLink size={15} />
+            </a>
+          )}
+          <a
+            href={repo.html_url || `https://github.com/${GITHUB_USERNAME}/${repo.name}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-view-github"
+          >
+            <span>View on GitHub</span>
+            <ExternalLink size={15} />
+          </a>
+        </div>
       </div>
 
       {/* Tabs Navigation */}

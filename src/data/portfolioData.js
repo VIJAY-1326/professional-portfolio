@@ -10,13 +10,13 @@
 export const personalInfo = {
   name: "Malla Vijay Sai",
   preferredName: "Vijay Sai",
-  title: "Full-Stack & Frontend Developer",
-  subtitle: "B.Tech Data Science Undergraduate • MERN & Modern Web Architecture",
+  title: "Full-Stack Developer & UI/UX Enthusiast",
+  subtitle: "B.Tech Data Science Undergraduate • MERN, MySQL & Modern Web",
   location: "Tekkali, Srikakulam, Andhra Pradesh, India",
   institution: "Aditya Institute of Technology and Management (AITAM)",
   degree: "B.Tech in Data Science (2024 - 2028)",
   status: "Available for internships & software engineering roles",
-  bio: "Passionate web developer and undergraduate student at AITAM with a strong focus on building responsive, high-performance web applications. Experienced in developing full-stack platforms with React, Node.js, Express, and MySQL, with a foundational background in C, C++, and Java. Driven by solving practical problems through clean code, scalable architecture, and intuitive UI/UX design.",
+  bio: "B.Tech Data Science undergraduate at AITAM and aspiring full-stack developer building modern, responsive web applications. Experienced in React, Vite, Tailwind CSS, Node.js, Express, and MySQL, with a strong programming foundation in C, C++, Java, and JavaScript, alongside UI/UX prototyping in Figma and analytics in Power BI.",
   
   // Contact details verified from public profile & repositories
   email: "vijaysaimalla@gmail.com",
@@ -34,10 +34,10 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Public Repositories", value: "7", description: "Verified code on GitHub" },
-  { label: "Practical Projects", value: "4+", description: "Full-stack & responsive web apps" },
-  { label: "Hackathons Participated", value: "5+", description: "Collaborative building & ideation" },
-  { label: "Technical Presentations", value: "10+", description: "Project showcases & demos" }
+  { label: "Public Repositories", value: "7", description: "Verified repositories on GitHub" },
+  { label: "GitHub Commits", value: "176+", description: "Active commits across 2026" },
+  { label: "Live Deployments", value: "4", description: "Hosted on Vercel & GitHub Pages" },
+  { label: "Practical Projects", value: "6", description: "Full-stack & frontend web apps" }
 ];
 
 export const corePrinciples = [
@@ -76,11 +76,14 @@ export const skillCategories = [
   },
   {
     name: "Frontend Development",
-    description: "Verified frontend libraries and web fundamentals",
+    description: "Verified frontend libraries, styling, and build tools across GitHub repos",
     skills: [
       { name: "HTML5", level: "Proficient", icon: "FileCode", tag: "Semantic Markup" },
       { name: "CSS3", level: "Proficient", icon: "Palette", tag: "Responsive Styling" },
-      { name: "React.js", level: "Proficient", icon: "Atom", tag: "Component Architecture" }
+      { name: "React.js", level: "Proficient", icon: "Atom", tag: "Component Architecture" },
+      { name: "Tailwind CSS", level: "Proficient", icon: "Wind", tag: "Utility-First UI" },
+      { name: "Framer Motion", level: "Intermediate", icon: "Sparkles", tag: "60fps Animations" },
+      { name: "Vite", level: "Proficient", icon: "Zap", tag: "Modern Build Tool" }
     ]
   },
   {
@@ -88,18 +91,21 @@ export const skillCategories = [
     description: "Verified backend runtimes, frameworks, and data stores",
     skills: [
       { name: "Node.js", level: "Intermediate", icon: "Server", tag: "Backend Runtime" },
-      { name: "Express.js", level: "Intermediate", icon: "Network", tag: "Server Framework" },
+      { name: "Express.js", level: "Intermediate", icon: "Network", tag: "REST APIs" },
+      { name: "MySQL", level: "Intermediate", icon: "Database", tag: "Relational SQL" },
       { name: "MongoDB", level: "Intermediate", icon: "HardDrive", tag: "NoSQL Database" }
     ]
   },
   {
-    name: "Development Tools",
-    description: "Version control and development environments",
+    name: "Development & DevOps Tools",
+    description: "Version control, containers, deployment, and development environments",
     skills: [
       { name: "Git", level: "Proficient", icon: "GitBranch", tag: "Version Control" },
       { name: "GitHub", level: "Proficient", icon: "Github", tag: "Code Hosting" },
       { name: "Git Bash", level: "Proficient", icon: "Terminal", tag: "CLI & Scripting" },
-      { name: "VS Code", level: "Proficient", icon: "Laptop", tag: "Development IDE" }
+      { name: "VS Code", level: "Proficient", icon: "Laptop", tag: "Development IDE" },
+      { name: "Docker", level: "Intermediate", icon: "Box", tag: "Containerization" },
+      { name: "Vercel", level: "Proficient", icon: "Globe", tag: "Cloud Deployment" }
     ]
   },
   {
@@ -119,35 +125,70 @@ export const featuredProjects = [
     title: "Restaura — Full-Stack Gourmet Dining Platform",
     category: "Full-Stack Web App",
     badge: "Flagship Project",
-    tagline: "Enterprise-grade restaurant management and customer ordering platform with Docker containerization.",
-    description: "A comprehensive full-stack culinary commerce and operations platform. Built with a decoupled architecture featuring a modern React frontend and a robust Node.js/Express REST API backed by MySQL 8.0. Includes executive administration dashboards, dynamic multi-filter food catalogs, persistent cart & wishlist, secure JWT authentication with role authorization, and real-time order lifecycle tracking.",
+    tagline: "Enterprise-grade restaurant ordering and management platform with Docker containerization.",
+    description: "A comprehensive full-stack culinary commerce and operations platform. Built with a decoupled architecture featuring a modern React client and a robust Node.js/Express REST API backed by MySQL 8.0. Includes an Executive Administration Portal, multi-filter gastronomic menu, persistent cart & wishlist, 6-stage live order tracking, and Docker/Railway/Render deployment workflows.",
     technologies: ["React.js", "Vite", "Node.js", "Express.js", "MySQL 8.0", "Tailwind CSS", "Docker", "JWT"],
     githubUrl: "https://github.com/VIJAY-1326/restaura",
-    liveDemoUrl: null, // No public hosted URL configured in repo yet, full Docker setup provided
+    liveDemoUrl: null,
     status: "Production Ready Architecture",
     highlights: [
-      "Executive Admin Portal with live operational metrics and 30-day velocity analytics",
-      "Dynamic gourmet food catalog with search, category filtering, and dietary preferences",
-      "Robust REST API with automated MySQL schema migrations and seeding scripts",
-      "Secure JWT authentication with role-based access control (Admin & Customer roles)",
-      "Persistent cart and wishlist management with real-time tax and delivery calculations",
-      "Containerized deployment workflow using Docker and multi-service docker-compose"
+      "Executive Admin Portal with live operational metrics, revenue summaries, and CRUD catalog management",
+      "Gastronomic menu with dietary filters (Veg/Non-Veg/Vegan), keyword search, and price sorting",
+      "6-stage live order tracking timeline (PLACED -> CONFIRMED -> PREPARING -> READY -> OUT_FOR_DELIVERY -> DELIVERED)",
+      "Secure JWT authentication with role-based access control and relational MySQL 8.0 persistence",
+      "Containerized multi-service deployment workflow using Docker and Docker Compose"
     ],
     architecture: {
       frontend: "React 18 + Vite + Tailwind CSS + Lucide React + React Router",
-      backend: "Node.js + Express.js REST API on port 5005 with health endpoints",
-      database: "MySQL 8.0 relational schema with strict foreign keys & transactions",
+      backend: "Node.js + Express.js REST API with structured controllers",
+      database: "MySQL 8.0 relational schema with foreign keys & automated seeding",
       devops: "Docker, Docker Compose, Railway & Render configurations"
     }
   },
   {
+    id: "hostel-outpass",
+    title: "Hostel Outpass Management System",
+    category: "Multi-Role Web Application",
+    badge: "Active Development",
+    tagline: "Multi-role campus hostel permission and QR-verified digital clearance workflow.",
+    description: "An actively developed institutional hostel outpass platform (76+ commits) replacing paper gate-passes with a digital multi-portal workflow. Features dedicated interfaces for Students, Caretakers, Hostel Admins, Gate Security, Super Admins, and Public verification with animated UI transitions and QR code pass generation.",
+    technologies: ["React 19", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "QRCode.react"],
+    githubUrl: "https://github.com/VIJAY-1326/Hostel_Outpass",
+    liveDemoUrl: null,
+    status: "Active Repository",
+    highlights: [
+      "Six dedicated role portals: Student, Caretaker, Hostel Admin, Security, Super Admin, and Public",
+      "Digital outpass generation with QR code verification via qrcode.react",
+      "Smooth interactive transitions and responsive layouts built with Framer Motion & Tailwind CSS v4",
+      "Streamlines campus leave requests, approvals, and gate checkout tracking"
+    ]
+  },
+  {
+    id: "restaurant-application",
+    title: "Restaurant Application — Culinary Storefront",
+    category: "Frontend Web Application",
+    badge: "Live on Vercel",
+    tagline: "Interactive restaurant ordering frontend with full customer flow, deployed live on Vercel.",
+    description: "A responsive React 19 + Vite restaurant web application featuring complete user journeys: dynamic menu browsing, wishlist, shopping cart, multi-step checkout, order confirmation, order history tracking, and user authentication flows.",
+    technologies: ["React 19", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "Axios"],
+    githubUrl: "https://github.com/VIJAY-1326/restaurant-application",
+    liveDemoUrl: "https://restaurant-application-phi-six.vercel.app",
+    status: "Live on Vercel",
+    highlights: [
+      "Complete customer commerce pages: Home, Menu, Cart, Checkout, OrderSuccess, MyOrders & Wishlist",
+      "Client-side routing with React Router DOM v7 and API integration via Axios",
+      "Authentication screens including Login, Register, Forgot Password, and My Profile",
+      "Deployed in production on Vercel with responsive styling across mobile and desktop"
+    ]
+  },
+  {
     id: "blisswebsite",
     title: "Bliss Business & Corporate Services Showcase",
-    category: "Frontend Web Application",
-    badge: "Live Deployment",
-    tagline: "Modern responsive web portal built for professional corporate and agency service presentation.",
-    description: "A clean, modern multi-section website designed for corporate service presentation, agency portfolio showcases, transparent pricing packages, and team member introductions. Employs semantic HTML5 markup, advanced CSS layout techniques (Flexbox & CSS Grid), and smooth user interaction points.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Flexbox & Grid"],
+    category: "Frontend Web Design",
+    badge: "GitHub Pages",
+    tagline: "Modern responsive web portal built for corporate and agency service presentation.",
+    description: "A clean, multi-section website designed for corporate service presentation, agency portfolio showcases, transparent pricing packages, and team member introductions using semantic HTML5 markup and modern CSS3 layouts.",
+    technologies: ["HTML5", "CSS3", "Responsive Design", "Flexbox & Grid"],
     githubUrl: "https://github.com/VIJAY-1326/blisswebsite.io",
     liveDemoUrl: "https://vijay-1326.github.io/blisswebsite.io/",
     status: "Live on GitHub Pages",
@@ -155,42 +196,42 @@ export const featuredProjects = [
       "Responsive layout optimized for smartphones, tablets, and desktop displays",
       "Structured services grid with custom SVG graphics and typography hierarchy",
       "Transparent multi-tier pricing table with highlighted featured plans",
-      "Interactive team directory with social touchpoints and contact form"
+      "Zero-dependency static build hosted on GitHub Pages"
     ]
   },
   {
-    id: "hostel-outpass",
-    title: "Hostel Outpass Automation System",
-    category: "Full-Stack System",
-    badge: "In Development",
-    tagline: "Automated digital workflow system for student residential permission requests and security approval.",
-    description: "A web-based management system created to streamline institutional hostel permission workflows. Replaces manual paper slips with an automated request lifecycle from student submission through faculty/warden digital sign-off to gate security checkout.",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Role-Based Auth"],
-    githubUrl: "https://github.com/VIJAY-1326/Hostel_Outpass",
-    liveDemoUrl: null,
-    status: "Active Repository",
+    id: "professional-portfolio",
+    title: "Professional Developer Portfolio",
+    category: "Interactive Web Showcase",
+    badge: "Live on Vercel",
+    tagline: "Interactive 3D developer portfolio with live GitHub API sync, IDE skills explorer, and dual themes.",
+    description: "Modern personal developer portfolio built with React 19, Vite, Framer Motion, and Three.js. Features a 3D curved project carousel, interactive VS Code-style skills IDE, live GitHub repository tree explorer, dual dark/light themes, and a resume viewer modal.",
+    technologies: ["React 19", "Vite", "Framer Motion", "Three.js", "Lucide React"],
+    githubUrl: "https://github.com/VIJAY-1326/professional-portfolio",
+    liveDemoUrl: "https://professional-portfolio-beta-seven.vercel.app",
+    status: "Live on Vercel",
     highlights: [
-      "Role-based permission architecture (Student, Warden, Gate Security)",
-      "Digital pass generation with timestamp verification",
-      "Real-time status tracking for pending, approved, and rejected applications",
-      "Designed to reduce institutional paper dependency and speed up clearance"
+      "Live GitHub REST API synchronization with interactive Bezier repository explorer",
+      "3D curved panoramic project showcase and WebGL/Canvas ambient backgrounds",
+      "VS Code-inspired sticky IDE skills explorer with instant copyable imports",
+      "Deployed continuously to Vercel and GitHub Pages"
     ]
   },
   {
-    id: "portfolio-v1",
-    title: "Developer Portfolio v1.0",
+    id: "basic-portfolio",
+    title: "Basic Personal Portfolio v1.0",
     category: "Web Design & Frontend",
-    badge: "Live Deployment",
-    tagline: "First-generation responsive personal portfolio exploring dark theme styling and custom CSS.",
-    description: "The initial iteration of Vijay's personal portfolio website, featuring custom dark-mode styling, responsive navigation, skills presentation, educational milestones, and social connectivity.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "FontAwesome"],
-    githubUrl: "https://github.com/VIJAY-1326/portfolio.io",
-    liveDemoUrl: "https://vijay-1326.github.io/portfolio.io/",
+    badge: "Live on GitHub Pages",
+    tagline: "First-generation responsive personal portfolio built with semantic HTML5 and custom CSS3.",
+    description: "The foundational iteration of Vijay's personal portfolio website, featuring custom dark-mode styling, responsive navigation, skills presentation, and academic milestones hosted on GitHub Pages.",
+    technologies: ["HTML5", "CSS3", "Responsive Design"],
+    githubUrl: "https://github.com/VIJAY-1326/basic-portfolio",
+    liveDemoUrl: "https://vijay-1326.github.io/basic-portfolio/",
     status: "Live on GitHub Pages",
     highlights: [
-      "Dark theme color palette with glowing borders and glass accents",
-      "Custom responsive navigation with mobile hamburger toggle",
-      "Timeline-based academic history presentation"
+      "Pure HTML5 & CSS3 architecture with custom styling and responsive layout",
+      "Foundational milestone showcasing personal projects and academic background",
+      "Deployed publicly on GitHub Pages"
     ]
   }
 ];
@@ -271,6 +312,44 @@ export const educationHistory = [
 export const fallbackRepositories = [
   {
     id: 1,
+    name: "Hostel_Outpass",
+    full_name: "VIJAY-1326/Hostel_Outpass",
+    html_url: "https://github.com/VIJAY-1326/Hostel_Outpass",
+    description: "Multi-role campus hostel outpass management system built with React 19, Vite, Tailwind CSS, Framer Motion, and QR code verification.",
+    language: "JavaScript",
+    stargazers_count: 0,
+    forks_count: 0,
+    topics: ["react", "vite", "tailwindcss", "framer-motion", "qrcode"],
+    updated_at: "2026-12-03T06:00:36Z"
+  },
+  {
+    id: 2,
+    name: "professional-portfolio",
+    full_name: "VIJAY-1326/professional-portfolio",
+    html_url: "https://github.com/VIJAY-1326/professional-portfolio",
+    homepage: "https://professional-portfolio-beta-seven.vercel.app",
+    description: "Interactive 3D developer portfolio with React 19, Vite, Framer Motion, Three.js, and live GitHub API sync.",
+    language: "JavaScript",
+    stargazers_count: 0,
+    forks_count: 0,
+    topics: ["react", "vite", "framer-motion", "threejs", "portfolio"],
+    updated_at: "2026-11-06T12:09:29Z"
+  },
+  {
+    id: 3,
+    name: "restaurant-application",
+    full_name: "VIJAY-1326/restaurant-application",
+    html_url: "https://github.com/VIJAY-1326/restaurant-application",
+    homepage: "https://restaurant-application-phi-six.vercel.app",
+    description: "Interactive restaurant web application with menu catalog, cart, checkout, wishlist, and order tracking, live on Vercel.",
+    language: "CSS",
+    stargazers_count: 0,
+    forks_count: 0,
+    topics: ["react", "vite", "tailwindcss", "framer-motion", "vercel"],
+    updated_at: "2026-11-06T03:47:05Z"
+  },
+  {
+    id: 4,
     name: "restaura",
     full_name: "VIJAY-1326/restaura",
     html_url: "https://github.com/VIJAY-1326/restaura",
@@ -282,51 +361,41 @@ export const fallbackRepositories = [
     updated_at: "2026-10-10T20:07:47Z"
   },
   {
-    id: 2,
+    id: 5,
+    name: "basic-portfolio",
+    full_name: "VIJAY-1326/basic-portfolio",
+    html_url: "https://github.com/VIJAY-1326/basic-portfolio",
+    homepage: "https://vijay-1326.github.io/basic-portfolio/",
+    description: "First-generation responsive personal portfolio web application built with HTML5 and CSS3, live on GitHub Pages.",
+    language: "CSS",
+    stargazers_count: 0,
+    forks_count: 0,
+    topics: ["portfolio", "css3", "html5", "github-pages"],
+    updated_at: "2026-11-04T07:07:16Z"
+  },
+  {
+    id: 6,
     name: "blisswebsite.io",
     full_name: "VIJAY-1326/blisswebsite.io",
     html_url: "https://github.com/VIJAY-1326/blisswebsite.io",
+    homepage: "https://vijay-1326.github.io/blisswebsite.io/",
     description: "Modern, responsive multi-section commercial website with services showcase, portfolio, and pricing tiers.",
     language: "CSS",
     stargazers_count: 0,
     forks_count: 0,
-    topics: ["html5", "css3", "javascript", "responsive-design"],
+    topics: ["html5", "css3", "responsive-design"],
     updated_at: "2026-08-22T06:09:44Z"
   },
   {
-    id: 3,
-    name: "Hostel_Outpass",
-    full_name: "VIJAY-1326/Hostel_Outpass",
-    html_url: "https://github.com/VIJAY-1326/Hostel_Outpass",
-    description: "Hostel Outpass management and digital approval workflow system for university residential campuses.",
-    language: "JavaScript",
-    stargazers_count: 0,
-    forks_count: 0,
-    topics: ["mern-stack", "react", "express", "mongodb"],
-    updated_at: "2026-10-12T11:19:58Z"
-  },
-  {
-    id: 4,
-    name: "portfolio.io",
-    full_name: "VIJAY-1326/portfolio.io",
-    html_url: "https://github.com/VIJAY-1326/portfolio.io",
-    description: "Responsive personal portfolio web application built with HTML, CSS, and modern interactive elements.",
-    language: "CSS",
-    stargazers_count: 0,
-    forks_count: 0,
-    topics: ["portfolio", "css", "html5", "javascript"],
-    updated_at: "2026-08-06T12:13:34Z"
-  },
-  {
-    id: 5,
+    id: 7,
     name: "VIJAY-1326",
     full_name: "VIJAY-1326/VIJAY-1326",
     html_url: "https://github.com/VIJAY-1326/VIJAY-1326",
-    description: "Special GitHub Profile configuration repository showcasing bio, tech badges, and learning path.",
+    description: "GitHub Profile README repository featuring developer arsenal, learning roadmap, 3D contribution graph, and analytics.",
     language: "Markdown",
     stargazers_count: 0,
     forks_count: 0,
     topics: ["profile", "github-readme"],
-    updated_at: "2026-08-26T05:35:39Z"
+    updated_at: "2026-12-02T20:02:29Z"
   }
 ];

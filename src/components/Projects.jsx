@@ -636,7 +636,7 @@ export default function Projects({ activeModalProject, setActiveModalProject }) 
           {/* Dots Indicator with Project Counter */}
           <div className="mobile-control-center">
             <span className="mobile-counter-text">
-              Project <strong style={{ color: activeMobileProject.accentColor }}>{activeMobileProject.number}</strong> of 04
+              Project <strong style={{ color: activeMobileProject.accentColor }}>{activeMobileProject.number}</strong> of {String(sortedProjects.length).padStart(2, '0')}
             </span>
             <div className="mobile-control-dots">
               {sortedProjects.map((p, idx) => (

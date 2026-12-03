@@ -201,6 +201,59 @@ export default function ProjectStickyPreview({ project }) {
         </div>
       );
 
+    case 'restaurant-app':
+      return (
+        <div className="preview-screen-card preview-restaura">
+          {/* Storefront Navigation */}
+          <div className="preview-chrome-nav">
+            <div className="preview-brand-group">
+              <span className="brand-dot" style={{ background: '#10B981', boxShadow: '0 0 8px #10B981' }} />
+              <span className="preview-brand-title">Bistro App</span>
+            </div>
+            <div className="preview-nav-links">
+              <span className="nav-item is-active">Menu</span>
+              <span className="nav-item">Wishlist</span>
+              <span className="nav-item">Cart</span>
+              <span className="nav-item">Orders</span>
+            </div>
+            <button
+              type="button"
+              className="preview-nav-cta"
+              style={{ background: '#10B981', color: '#FFFFFF' }}
+            >
+              Checkout
+            </button>
+          </div>
+
+          {/* Culinary Storefront Hero */}
+          <div className="preview-hero-layout">
+            <div className="preview-hero-text">
+              <h4 className="preview-hero-title">
+                Fresh Flavors <br />
+                <span style={{ color: '#34D399' }}>Delivered Fast</span>
+              </h4>
+              <p className="preview-hero-sub">Browse dishes, manage cart &amp; track live orders on Vercel.</p>
+              <div className="preview-cta-row">
+                <span className="preview-btn-primary" style={{ background: '#10B981' }}>Order Now</span>
+                <span className="preview-btn-ghost">My Orders</span>
+              </div>
+            </div>
+
+            <div className="preview-gourmet-visual">
+              <div className="gourmet-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80"
+                  alt="Restaurant storefront dish"
+                  className="gourmet-img"
+                  loading="lazy"
+                />
+                <div className="gourmet-ambient-glare" />
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+
     case 'portfolio':
     default:
       return (
